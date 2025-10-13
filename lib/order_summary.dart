@@ -194,14 +194,16 @@ class _OrderSummaryState extends State<OrderSummary> {
                             children: [
                               Icon(Icons.info, color: Colors.black),
                               SizedBox(width: 15,),
-                              Column(
-                                crossAxisAlignment: CrossAxisAlignment.start,
-                                children: [
-                                  Text("Booking policy", style: GoogleFonts.poppins(fontWeight: FontWeight.bold),),
-                                  Text("Free cancellation up to 5 hours before\n"
-                                      "your booking time. Equipment rental\n"
-                                      "available on site.", style: GoogleFonts.poppins(),),
-                                ],
+                              Expanded(
+                                child: Column(
+                                  crossAxisAlignment: CrossAxisAlignment.start,
+                                  children: [
+                                    Text("Booking policy", style: GoogleFonts.poppins(fontWeight: FontWeight.bold),),
+                                    Text("Free cancellation up to 5 hours before\n"
+                                        "your booking time. Equipment rental\n"
+                                        "available on site.", style: GoogleFonts.poppins(),),
+                                  ],
+                                ),
                               ),
                             ],
                           )

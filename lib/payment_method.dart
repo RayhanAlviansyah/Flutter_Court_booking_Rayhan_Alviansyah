@@ -161,14 +161,16 @@ class _PaymentMethodState extends State<PaymentMethod> {
                             children: [
                               Icon(Icons.info, color: Colors.black),
                               SizedBox(width: 15,),
-                              Column(
-                                crossAxisAlignment: CrossAxisAlignment.start,
-                                children: [
-                                  Text("Booking policy", style: GoogleFonts.poppins(fontWeight: FontWeight.bold),),
-                                  Text("Your payment method can’t be\n"
-                                      "changed after completing the order\n",
-                                      style: GoogleFonts.poppins(),),
-                                ],
+                              Expanded(
+                                child: Column(
+                                  crossAxisAlignment: CrossAxisAlignment.start,
+                                  children: [
+                                    Text("Booking policy", style: GoogleFonts.poppins(fontWeight: FontWeight.bold),),
+                                    Text("Your payment method can’t be\n"
+                                        "changed after completing the order\n",
+                                        style: GoogleFonts.poppins(),),
+                                  ],
+                                ),
                               ),
                             ],
                           )
